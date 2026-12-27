@@ -1,0 +1,6 @@
+{
+  "name": "Serverless File Pipeline",
+  "description": "Interactive test workbench for the AWS S3, Lambda, DynamoDB, SNS, IAM, and CloudWatch serverless file processing pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
