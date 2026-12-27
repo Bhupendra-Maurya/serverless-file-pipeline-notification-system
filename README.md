@@ -21,7 +21,7 @@ A small business receives hundreds of PDFs, CSVs, and images every day. Staff ma
 - **No idle infrastructure:** Run strictly on demand with zero servers to patch or keep running between uploads.
 
 ## 3. Architecture Diagram
-![Architecture Diagram](./public/image.png)
+![Architecture Diagram](/Public/architecture-diagram.png)
 
 
 ### AWS Services & Purpose
